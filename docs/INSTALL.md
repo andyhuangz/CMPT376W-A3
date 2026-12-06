@@ -10,7 +10,7 @@ These instructions are for intended users. They should work on different machine
 
 ## Getting the program
 
-Get LogLens from the GitHub repository. Look for the green button, download the ZIP, and then extract it into a folder of your decision. Cloning the repository is also a valid alternative. Make sure your terminal directory is at the same level as the `loglens.py` file, which is the root level of the repository.
+Get LogLens from the GitHub repository. Look for the green button, download the ZIP, and then extract it into a folder of your decision. Cloning the repository is also a valid alternative. Make sure your terminal directory is at the same level as the `loglens.py` file, which is at the root level of the repository.
 
 To see a list of options, run this command at the repository's root directory:
 `python loglens.py --help`
